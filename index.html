@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecom Bazar - Product Catalog</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">🛍️ Ecom Bazar</h1>
+                <div class="search-wrapper">
+                    <div class="search-container">
+                        <input type="text" id="searchInput" placeholder="Search products..." class="search-input">
+                        <button class="search-btn">🔍</button>
+                    </div>
+                    <div class="search-dropdown" id="searchDropdown"></div>
+                </div>
+                <button class="cart-btn" id="cartBtn">
+                    🛒 Cart <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Filters Section -->
+            <section class="filters-section">
+                <div class="filters-header">
+                    <h2>Filter Products</h2>
+                    <button class="filter-toggle-btn" id="filterToggleBtn">☰ Filters</button>
+                </div>
+                <div class="filters-wrapper">
+                    <button class="filter-nav filter-prev" aria-label="Scroll filters left">◀</button>
+                    <div class="filters" id="filtersContainer">
+                        <button class="filter-btn active" data-category="all">All Products</button>
+                        <button class="filter-btn" data-category="Electronics">Electronics</button>
+                        <button class="filter-btn" data-category="Fashion">Fashion</button>
+                        <button class="filter-btn" data-category="Accessories">Accessories</button>
+                        <button class="filter-btn" data-category="Home & Kitchen">Home & Kitchen</button>
+                        <button class="filter-btn" data-category="Sports & Outdoors">Sports & Outdoors</button>
+                        <button class="filter-btn" data-category="Books & Media">Books & Media</button>
+                        <button class="filter-btn" data-category="Beauty & Personal Care">Beauty & Personal Care</button>
+                        <button class="filter-btn" data-category="Toys & Games">Toys & Games</button>
+                        <button class="filter-btn" data-category="Automotive">Automotive</button>
+                    </div>
+                    <button class="filter-nav filter-next" aria-label="Scroll filters right">▶</button>
+                </div>
+            </section>
+
+            <!-- Products Grid -->
+            <section class="products-section">
+                <h2 id="productsTitle">All Products</h2>
+                <div class="products-grid" id="productsGrid">
+                    <!-- Products will be dynamically loaded here -->
+                </div>
+                <div class="no-products" id="noProducts" style="display: none;">
+                    <p>No products found. Try a different search or filter.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Shopping Cart</h2>
+            <button class="close-cart" id="closeCart">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total: $<span id="cartTotal">0.00</span></span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Cart Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-modal" id="checkoutModal">
+        <div class="checkout-content">
+            <div class="checkout-header">
+                <h2>Checkout Summary</h2>
+                <button class="close-checkout" id="closeCheckout">✕</button>
+            </div>
+            <div class="checkout-body" id="checkoutBody">
+                <!-- Checkout items will be displayed here -->
+            </div>
+            <div class="checkout-footer">
+                <div class="checkout-total">
+                    <strong>Grand Total: $<span id="checkoutTotal">0.00</span></strong>
+                </div>
+                <button class="place-order-btn" id="placeOrderBtn">Place Order</button>
+            </div>
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-col footer-col--brand">
+                <h3 class="footer-logo">🛍️ <span>Ecom Bazar</span></h3>
+                <p class="footer-desc">Your one-stop shop for curated electronics, fashion, home goods and more. Quality products at great prices.</p>
+            </div>
+            <div class="footer-col footer-col--social">
+                <ul class="social-list" aria-label="Social links">
+                    <li><a href="#" aria-label="Facebook" class="social-link">Facebook</a></li>
+                    <li><a href="#" aria-label="Twitter" class="social-link">Twitter</a></li>
+                    <li><a href="#" aria-label="Instagram" class="social-link">Instagram</a></li>
+                    <li><a href="#" aria-label="LinkedIn" class="social-link">LinkedIn</a></li>
+                </ul>
+            </div>
+            <div class="footer-col footer-col--about">
+                <ul class="footer-links">
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Terms</a></li>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <small>&copy; <span id="year"></span> Ecom Bazar. All rights reserved.</small>
+            </div>
+        </div>
+    </footer>
+     <script src="script.js"></script>
+</body>
+</html>
+

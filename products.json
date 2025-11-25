@@ -1,0 +1,219 @@
+[
+  {
+    "id": 1,
+    "title": "Wireless Headphones",
+    "description": "Premium wireless headphones with noise cancellation and 30-hour battery life. Perfect for music lovers and professionals.",
+    "category": "Electronics",
+    "price": 129.99,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+  },
+  {
+    "id": 2,
+    "title": "Smart Watch",
+    "description": "Feature-rich smartwatch with fitness tracking, heart rate monitor, and smartphone notifications. Water-resistant design.",
+    "category": "Electronics",
+    "price": 249.99,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+  },
+  {
+    "id": 3,
+    "title": "Laptop Backpack",
+    "description": "Durable laptop backpack with multiple compartments, padded laptop sleeve, and USB charging port. Ideal for students and professionals.",
+    "category": "Accessories",
+    "price": 59.99,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500"
+  },
+  {
+    "id": 4,
+    "title": "Running Shoes",
+    "description": "Comfortable running shoes with breathable mesh upper and cushioned sole. Perfect for daily workouts and long runs.",
+    "category": "Fashion",
+    "price": 89.99,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+  },
+  {
+    "id": 5,
+    "title": "Coffee Maker",
+    "description": "Programmable coffee maker with thermal carafe, 12-cup capacity, and auto shut-off feature. Start your day right!",
+    "category": "Home & Kitchen",
+    "price": 79.99,
+    "image": "https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=500"
+  },
+  {
+    "id": 6,
+    "title": "Bluetooth Speaker",
+    "description": "Portable Bluetooth speaker with 360-degree sound, waterproof design, and 20-hour battery life. Take music anywhere!",
+    "category": "Electronics",
+    "price": 69.99,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500"
+  },
+  {
+    "id": 7,
+    "title": "Leather Wallet",
+    "description": "Genuine leather wallet with RFID blocking technology, multiple card slots, and cash compartment. Sleek and secure.",
+    "category": "Accessories",
+    "price": 39.99,
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=500"
+  },
+  {
+    "id": 8,
+    "title": "Sunglasses",
+    "description": "Stylish polarized sunglasses with UV400 protection and lightweight frame. Perfect for sunny days and outdoor activities.",
+    "category": "Fashion",
+    "price": 49.99,
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500"
+  },
+  {
+    "id": 9,
+    "title": "Desk Lamp",
+    "description": "LED desk lamp with adjustable brightness, color temperature control, and USB charging port. Modern and functional.",
+    "category": "Home & Kitchen",
+    "price": 34.99,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=500"
+  },
+  {
+    "id": 10,
+    "title": "Wireless Mouse",
+    "description": "Ergonomic wireless mouse with precision tracking, long battery life, and comfortable grip. Perfect for work and gaming.",
+    "category": "Electronics",
+    "price": 29.99,
+    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=500"
+  },
+  {
+    "id": 11,
+    "title": "Yoga Mat",
+    "description": "Non-slip yoga mat with extra cushioning, carrying strap, and eco-friendly material. Ideal for yoga and fitness enthusiasts.",
+    "category": "Fashion",
+    "price": 24.99,
+    "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=500"
+  },
+  {
+    "id": 12,
+    "title": "Phone Case",
+    "description": "Protective phone case with shock absorption, raised edges for screen protection, and slim design. Keep your phone safe!",
+    "category": "Accessories",
+    "price": 19.99,
+    "image": "https://images.unsplash.com/photo-1556656793-08538906a9f8?w=500"
+  },
+  {
+    "id": 13,
+    "title": "Basketball",
+    "description": "Professional-grade basketball with superior grip and durability. Perfect for indoor and outdoor courts.",
+    "category": "Sports & Outdoors",
+    "price": 44.99,
+    "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=500"
+  },
+  {
+    "id": 14,
+    "title": "Camping Tent",
+    "description": "Waterproof 4-person camping tent with easy setup, ventilation windows, and durable materials. Adventure ready!",
+    "category": "Sports & Outdoors",
+    "price": 149.99,
+    "image": "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=500"
+  },
+  {
+    "id": 15,
+    "title": "Fitness Tracker",
+    "description": "Advanced fitness tracker with heart rate monitor, sleep tracking, and 7-day battery life. Stay active!",
+    "category": "Sports & Outdoors",
+    "price": 79.99,
+    "image": "https://images.unsplash.com/photo-1576243345690-4e4b79b63288?w=500"
+  },
+  {
+    "id": 16,
+    "title": "Novel Collection",
+    "description": "Bestselling novel collection with 5 popular fiction books. Perfect for book lovers and reading enthusiasts.",
+    "category": "Books & Media",
+    "price": 49.99,
+    "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500"
+  },
+  {
+    "id": 17,
+    "title": "Wireless Earbuds",
+    "description": "True wireless earbuds with noise cancellation, touch controls, and 24-hour battery life. Premium sound quality.",
+    "category": "Electronics",
+    "price": 99.99,
+    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500"
+  },
+  {
+    "id": 18,
+    "title": "Face Moisturizer",
+    "description": "Hydrating face moisturizer with SPF 30, vitamin E, and hyaluronic acid. Keep your skin healthy and glowing.",
+    "category": "Beauty & Personal Care",
+    "price": 29.99,
+    "image": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=500"
+  },
+  {
+    "id": 19,
+    "title": "Perfume Set",
+    "description": "Luxury perfume set with 3 different fragrances. Long-lasting scent perfect for any occasion.",
+    "category": "Beauty & Personal Care",
+    "price": 64.99,
+    "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?w=500"
+  },
+  {
+    "id": 20,
+    "title": "Board Game Collection",
+    "description": "Classic board game collection with 4 popular games. Perfect for family game nights and gatherings.",
+    "category": "Toys & Games",
+    "price": 54.99,
+    "image": "https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=500"
+  },
+  {
+    "id": 21,
+    "title": "Puzzle Set",
+    "description": "1000-piece jigsaw puzzle set with beautiful artwork. Great for relaxation and mental exercise.",
+    "category": "Toys & Games",
+    "price": 19.99,
+    "image": "https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=500"
+  },
+  {
+    "id": 22,
+    "title": "Car Phone Mount",
+    "description": "Magnetic car phone mount with 360-degree rotation and strong grip. Keep your phone secure while driving.",
+    "category": "Automotive",
+    "price": 24.99,
+    "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=500"
+  },
+  {
+    "id": 23,
+    "title": "Car Charger",
+    "description": "Fast charging car charger with dual USB ports and LED indicator. Charge multiple devices on the go.",
+    "category": "Automotive",
+    "price": 16.99,
+    "image": "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=500"
+  },
+  {
+    "id": 24,
+    "title": "Air Fryer",
+    "description": "Digital air fryer with 5.5-quart capacity, multiple cooking modes, and easy-clean basket. Healthy cooking made easy!",
+    "category": "Home & Kitchen",
+    "price": 89.99,
+    "image": "https://images.unsplash.com/photo-1556910103-2c027eb7ef06?w=500"
+  },
+  {
+    "id": 25,
+    "title": "Hiking Backpack",
+    "description": "Lightweight hiking backpack with hydration system, multiple pockets, and adjustable straps. Perfect for outdoor adventures.",
+    "category": "Sports & Outdoors",
+    "price": 74.99,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500"
+  },
+  {
+    "id": 26,
+    "title": "Skincare Set",
+    "description": "Complete skincare set with cleanser, toner, serum, and moisturizer. Achieve radiant and healthy skin.",
+    "category": "Beauty & Personal Care",
+    "price": 59.99,
+    "image": "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=500"
+  },
+  {
+    "id": 27,
+    "title": "Action Camera",
+    "description": "4K action camera with waterproof case, image stabilization, and WiFi connectivity. Capture your adventures!",
+    "category": "Electronics",
+    "price": 179.99,
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500"
+  }
+]
+
